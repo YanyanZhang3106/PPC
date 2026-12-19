@@ -1,0 +1,3 @@
+from .push_cube import DynamicPushCubeEasyEnv
+from .place_sphere import DynamicPlaceSphereEasyEnv
+from .press_button import DynamicPressButtonEasyEnv

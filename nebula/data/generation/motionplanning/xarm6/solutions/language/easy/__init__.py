@@ -1,0 +1,3 @@
+from .logic_ops import LanguageLogicOpsEasySolution
+from .ambiguity import LanguageAmbiguityEasySolution
+from .error import LanguageErrorEasySolution

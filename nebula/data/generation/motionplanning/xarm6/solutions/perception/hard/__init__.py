@@ -1,0 +1,4 @@
+
+from .pick_color_hard import PerceptionColorHardSolution
+from .pick_shape_hard import PerceptionShapeHardSolution
+from .pick_size_hard import PerceptionSizeHardSolution

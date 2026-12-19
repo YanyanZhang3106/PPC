@@ -1,0 +1,2 @@
+from .push_cube import SpatialPushCubeEasySolution
+from .place_sphere import SpatialPlaceSphereEasySolution

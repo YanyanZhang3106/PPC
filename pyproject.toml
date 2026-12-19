@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppc"
+version = "1.0.0"
+description = "Training-free Pace-and-Path Correction for VLA models, and the MoveBench benchmark"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+# Simulator of MoveBench.
+sim = [
+    "torch",
+    "sapien>=3.0.0",
+    "gymnasium>=0.29.1",
+    "transforms3d",
+    "trimesh",
+    "h5py",
+    "tqdm",
+    "pyyaml",
+    "dacite",
+    "tyro",
+    "tabulate",
+    "lxml",
+    "pillow",
+    "matplotlib",
+    "IPython",
+    "GitPython",
+    "huggingface_hub",
+    "imageio[ffmpeg]",
+    "opencv-python",
+    "pytorch_kinematics",
+    "fast_kinematics==0.2.2; platform_system == 'Linux'",
+    "mplib==0.1.1; platform_system == 'Linux'",
+]
+
+[tool.setuptools.packages.find]
+include = ["ppc*", "movebench*", "nebula*"]
+
+[tool.setuptools.package-data]
+nebula = ["**/*"]

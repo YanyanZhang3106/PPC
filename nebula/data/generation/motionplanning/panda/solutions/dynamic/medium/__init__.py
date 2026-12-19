@@ -1,0 +1,4 @@
+
+from .push_cube import DynamicPushCubeMediumSolution
+from .place_sphere import DynamicPlaceSphereMediumSolution
+from .press_button import DynamicPressButtonMediumSolution

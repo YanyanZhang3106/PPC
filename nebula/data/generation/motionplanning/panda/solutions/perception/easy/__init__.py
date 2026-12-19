@@ -1,0 +1,4 @@
+
+from .pick_color_easy import PerceptionColorEasySolution
+from .pick_shape_easy import PerceptionShapeEasySolution
+from .pick_size_easy import PerceptionSizeEasySolution

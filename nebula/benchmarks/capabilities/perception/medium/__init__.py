@@ -1,0 +1,3 @@
+from .pick_color_medium import PerceptionColorMediumEnv
+from .pick_shape_medium import PerceptionShapeMediumEnv
+from .pick_size_medium import PerceptionSizeMediumEnv

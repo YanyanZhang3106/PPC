@@ -1,0 +1,3 @@
+from .pick_color_easy import PerceptionColorEasyEnv
+from .pick_shape_easy import PerceptionShapeEasyEnv
+from .pick_size_easy import PerceptionSizeEasyEnv

@@ -1,0 +1,4 @@
+
+from .pick_color_medium import PerceptionColorMediumSolution
+from .pick_shape_medium import PerceptionShapeMediumSolution
+from .pick_size_medium import PerceptionSizeMediumSolution
