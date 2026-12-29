@@ -1,7 +1,6 @@
 # [ICLR 2027] Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models
 
 [![arXiv](https://img.shields.io/badge/arXiv-2605.11459-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.11459)
-[![OpenReview](https://img.shields.io/badge/OpenReview-ICLR%202027-8c1b13)](https://openreview.net/forum?id=5LLu9seteI)
 [![Dataset](https://img.shields.io/badge/Dataset-MoveBench-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/yanyanzhang/MoveBench)
 
 ![PPC framework](assets/framework.png)
@@ -75,7 +74,7 @@ To evaluate another VLA, see [Adding a new VLA](docs/new_vla.md).
 ```bibtex
 @article{zhang2026overcoming,
   title={Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models},
-  author={Zhang, Yanyan and Song, Chaoda and Singh, Vikash and Li, Xinpeng and Ye, Kai and Hu, Zhe and Pu, Zhongzhu and Yin, Yu and Chaudhary, Vipin},
+  author={Zhang, Yanyan and Song, Chaoda and Singh, Vikash and Li, Xinpeng and Ye, Kai and Hu, Zhe and Pu, Zhongzhu and Liu, Disheng and Yin, Yu and Chaudhary, Vipin},
   journal={arXiv preprint arXiv:2605.11459},
   year={2026}
 }
